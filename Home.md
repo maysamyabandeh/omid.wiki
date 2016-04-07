@@ -89,7 +89,7 @@ The core architecture of the software is described in more detail here: [Technic
 
 # How about serializability?
 
-The serializablity is provided in the [readWrite](https://github.com/yahoo/omid/tree/readWrite) branch. Check out the details [here](https://github.com/yahoo/omid/wiki/Serializability).
+The serializablity is provided in the [readWrite](https://github.com/maysamyabandeh/omid/tree/readWrite) branch. Check out the details [here](https://github.com/maysamyabandeh/omid/wiki/Serializability and https://github.com/maysamyabandeh/omid/wiki/readWrite).
 
 # How about millions transactions per second?
 
