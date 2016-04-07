@@ -1,4 +1,4 @@
-Here, we explain the approach implemented in the [readWrite](https://github.com/yahoo/omid/tree/readWrite) branch to provide serializability with only preventing the read-write conflicts.
+Here, we explain the approach implemented in the [readWrite](https://github.com/maysamyabandeh/omid/tree/readWrite) branch to provide serializability with only preventing the read-write conflicts.
 
 # Essential Changes
 ## Client Library
