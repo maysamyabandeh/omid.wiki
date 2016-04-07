@@ -89,7 +89,7 @@ The core architecture of the software is described in more detail here: [Technic
 
 # How about serializability?
 
-The serializablity is provided in the [readWrite](https://github.com/maysamyabandeh/omid/tree/readWrite) branch. Check out the details [here](https://github.com/maysamyabandeh/omid/wiki/Serializability and https://github.com/maysamyabandeh/omid/wiki/readWrite).
+The serializablity is provided in the [readWrite](https://github.com/maysamyabandeh/omid/tree/readWrite) branch. Check out the details [here](https://github.com/maysamyabandeh/omid/wiki/Serializability) and  [here](https://github.com/maysamyabandeh/omid/wiki/readWrite).
 
 # How about millions transactions per second?
 
@@ -105,7 +105,7 @@ If you want to contribute, clone the repository and start hacking. If you want y
 * Flavio Junqueira (fpj@apache.org)
 * Ivan B. Kelly (... at yahoo-inc.com)
 * Benjamin Reed (... at yahoo-inc.com)
-* Maysam Yabandeh (myabandeh at qf.org.qa)
+* Maysam Yabandeh (myabandeh at dropbox)
 
 # Contact
 
